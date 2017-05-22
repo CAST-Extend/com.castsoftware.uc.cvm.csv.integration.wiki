@@ -30,8 +30,8 @@ To transport the NetSPI .csv file, in addition to the existing DMT packages, add
 * encoding : utf-8
 * delimiter ';' (semi-column)
 * quotechar " (double-quote)
-* CSV file with specific format : file must be compliant to expected format, with at least 3 columns : 
-Mas* terFindingName
+* **CSV file with specific format** : file must be compliant to expected format, with at least 3 columns : 
+* MasterFindingName
 * AffectedSource
 * AffectedSourceLine
 * The order does not matter.
