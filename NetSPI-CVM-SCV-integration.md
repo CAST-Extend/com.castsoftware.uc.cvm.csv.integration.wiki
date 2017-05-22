@@ -21,12 +21,24 @@ Select **NetSPI CVM security violations integration with AIP**, with appropriate
 All custom rules are grouped into a custom Technical Criteria, **Secure Coding - 3rd party analyzers**, contributing to **Security** Health Factor.
 
 # Packaging, delivering and analyzing your source code
-To transport the NetSPI .csv file, add a DMT package, named XXX.
-Have a single .csv file in this folder. Any name is fine.
-CSV file must be compliant to expected format, with at least 3 columns : 
-MasterFindingName
-AffectedSource
-AffectedSourceLine
-The order does not matter.
+To transport the NetSPI .csv file, in addition to the existing DMT packages, add a DMT package of type "Files on you file system" with following attributes (only first time using this extension, then it can be automated).
+* Package name = CVM_CSV
+* Root folder = a folder containing a unique .csv file.
+
+**CSV file specifications :**
+* filename : can be any valid Windows filename.
+* encoding : utf-8
+* delimiter ';' (semi-column)
+* quotechar " (double-quote)
+* CSV file with specific format : file must be compliant to expected format, with at least 3 columns : 
+Mas* terFindingName
+* AffectedSource
+* AffectedSourceLine
+* The order does not matter.
 First line of .csv file must reference these column names.
 
+# Limitations & evolutions
+Any new rules must be declared in 2 components:
+- in partial Metamodel, as a property
+- in Metric Tree, with a new metric_id, with PROPID used for the above property.
+The extension code (Python procedural code) is generic and does not need to be changed to accept new rules.
