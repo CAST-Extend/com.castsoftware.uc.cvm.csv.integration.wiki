@@ -12,6 +12,14 @@ Application level extension : .py code.
 
 All AIP versions AIP 7.3.4 to 8.2.x are supported
 
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+
 # Installation instructions
 Normal process apply : deploy to Extensions folder, and Manage Extension.
 Select **NetSPI CVM security violations integration with AIP**, with appropriate version.
