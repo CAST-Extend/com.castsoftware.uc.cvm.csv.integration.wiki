@@ -39,6 +39,22 @@ To transport the NetSPI .csv file, in addition to the existing DMT packages, add
 First line of .csv file must reference these column names.
 
 # Limitations & evolutions
+
+## Integration assumption
+Integration has the following assumption : Security SAST analyzers (having inbound integration to NetSPI) have been run on **same source code** as AIP (outbound integration from NetSPI).
+
+Same source code means:
+* same version of application
+* no source preparation has been done before AIP analysis (change in folder structure,...)
+
+Whenever the source code analyzed is different, integration cannot happen, because integration is based on source file name and path (AffectedSource).
+
+For this reason, **server analysis cannot be integrated** : Checkmarx or Fortify do analyse DDL files (.sql) wherease AIP onboarding has been performed with Extractor results (.uax and .src files).
+ .sql files are not known in the Analysis Service, therefore integration cannot happen.
+
+
+## Evolution - addition of quality rules
+
 Any new rules must be declared in 2 components:
 - in partial Metamodel, as a property
 - in Metric Tree, with a new metric_id, with PROPID used for the above property.
