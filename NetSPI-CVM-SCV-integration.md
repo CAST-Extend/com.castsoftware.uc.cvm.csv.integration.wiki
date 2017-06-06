@@ -42,7 +42,8 @@ Abnormal execution will be reported as an uncaught exception, or other managed m
 
 ## sample uncaught exception in Application Level extension
 
-`
+```
+
 ...
 2017-06-06 17:18:04,246 	INFO	MODULMSG ; Body	Running code at the end of an application
  2017-06-06 17:18:05,625 	WARNING	MODULMSG ; Body	plugin has encountered the following error : Traceback (most recent call last):
@@ -58,7 +59,8 @@ FileNotFoundError: [Errno 2] No such file or directory: 'missing file'
 
  2017-06-06 17:18:05,626 	INFO	MODULMSG ; Body	Done running plugin com.castsoftware.support.reprocase.sdk.error.management.
  2017-06-06 17:18:05,768 	INFO	MODULMSG ; Body	Running Extensions at application level Done
-`
+
+```
 
 
 
