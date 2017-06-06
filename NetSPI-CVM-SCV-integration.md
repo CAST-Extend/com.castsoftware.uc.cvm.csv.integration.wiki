@@ -28,17 +28,38 @@ Select **NetSPI CVM security violations integration with AIP**, with appropriate
 
 After each analysis, it is important to check manually (can be automated) the SDK application level log file. Only this file will tell if the specific processing has been performed correctly. The file name is **ApplicationExtensions.castlog**. Location is in LISA folder and can be found from CAST MS task list as follow:
 
-<TODO : INSERT HERE a CMS execution screen-shot>
+TODO : INSERT HERE a CMS execution screen-shot
 
 Select task corresponding to Application Level extensions execution
 
 Then click on the link in Statistics panel, and check the log messages. Sample log with correct execution
 
-<TODO : INSERT HERE a LogViewer execution screen-shot>
+TODO : INSERT HERE a LogViewer execution screen-shot
 
 Normal log messages: TOBE listed here.
 
 Abnormal execution will be reported as an uncaught exception, or other managed message.
+
+## sample uncaught exception in Application Level extension
+
+`
+...
+2017-06-06 17:18:04,246 	INFO	MODULMSG ; Body	Running code at the end of an application
+ 2017-06-06 17:18:05,625 	WARNING	MODULMSG ; Body	plugin has encountered the following error : Traceback (most recent call last):
+  File "C:\Program Files\CAST\8.0.1\Binaries\ThirdParty\Python34\Lib\site-packages\cast\application\internal\find_plugins.py", line 50, in call_application_level_extensions
+    parameter)
+  File "C:\Program Files\CAST\8.0.1\Binaries\ThirdParty\Python34\lib\site-packages\cast\__init__.py", line 95, in _call_extension2
+    method(parameter)
+  File "C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.an_extension\application_level.py", line 12, in end_application
+    my_open_source_file('missing file')
+  File "C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.an_extension\application_level.py", line 29, in my_open_source_file
+    with open(path, 'rb') as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'missing file'
+
+ 2017-06-06 17:18:05,626 	INFO	MODULMSG ; Body	Done running plugin com.castsoftware.support.reprocase.sdk.error.management.
+ 2017-06-06 17:18:05,768 	INFO	MODULMSG ; Body	Running Extensions at application level Done
+`
+
 
 
 # What results can you expect?
