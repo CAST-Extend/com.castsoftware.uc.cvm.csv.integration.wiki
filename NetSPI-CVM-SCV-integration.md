@@ -24,6 +24,23 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 Normal process apply : deploy to Extensions folder, and Manage Extension.
 Select **NetSPI CVM security violations integration with AIP**, with appropriate version.
 
+# Operation instructions
+
+After each analysis, it is important to check manually (can be automated) the SDK application level log file. Only this file will tell if the specific processing has been performed correctly. The file name is **ApplicationExtensions.castlog**. Location is in LISA folder and can be found from CAST MS task list as follow:
+
+<TODO : INSERT HERE a CMS execution screen-shot>
+
+Select task corresponding to Application Level extensions execution
+
+Then click on the link in Statistics panel, and check the log messages. Sample log with correct execution
+
+<TODO : INSERT HERE a LogViewer execution screen-shot>
+
+Normal log messages: TOBE listed here.
+
+Abnormal execution will be reported as an uncaught exception, or other managed message.
+
+
 # What results can you expect?
 
 ## Additional rules related to security
