@@ -109,5 +109,5 @@ For AIP, only .vb and.cs source files **referenced by a selected .vbproj or .csp
 
 Any new rules must be declared in 2 components:
 - in partial Metamodel, as a property
-- in Metric Tree, with a new metric_id, with PROPID used for the above property. SETID is same for all rules.
+- in Metric Tree, with a new metric_id, with PROPID used for the above property. SETID is same for all rules.        
 The extension code (Python procedural code) has been made generic and does not need to be changed to accept new rules.
