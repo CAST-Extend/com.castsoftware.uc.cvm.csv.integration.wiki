@@ -94,6 +94,7 @@ Integration has the following assumption : Security SAST analyzers (having inbou
 Same source code means:
 * same version of application
 * no source preparation has been done before AIP analysis (change in folder structure,...)
+* source file name in column **AffectedSource **is a subset of AIP source file name (no different root folder)
 
 Whenever the source code analyzed is different, integration cannot happen, because integration is based on source file name and path (AffectedSource).
 
@@ -108,5 +109,5 @@ For AIP, only .vb and.cs source files **referenced by a selected .vbproj or .csp
 
 Any new rules must be declared in 2 components:
 - in partial Metamodel, as a property
-- in Metric Tree, with a new metric_id, with PROPID used for the above property.
-The extension code (Python procedural code) is generic and does not need to be changed to accept new rules.
+- in Metric Tree, with a new metric_id, with PROPID used for the above property. SETID is same for all rules.
+The extension code (Python procedural code) has been made generic and does not need to be changed to accept new rules.
