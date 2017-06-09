@@ -97,9 +97,12 @@ Same source code means:
 
 Whenever the source code analyzed is different, integration cannot happen, because integration is based on source file name and path (AffectedSource).
 
-For this reason, **server analysis cannot be integrated** : Checkmarx or Fortify do analyse DDL files (.sql) wherease AIP onboarding has been performed with Extractor results (.uax and .src files).
+For this reason, **server analysis cannot be integrated** : Checkmarx or Fortify do analyse DDL files (.sql) whereas AIP onboarding has been performed with Extractor results (.uax and .src files).
  .sql files are not known in the Analysis Service, therefore integration cannot happen.
 
+Other case of mismatch has been observed with .NET technologies:
+.vb and.cs source files **seem always analyzed** by Checkmarx or Fortify, even if not referenced in project files.
+For AIP, only .vb and.cs source files **referenced by a selected .vbproj or .csproj** will be saved in Analysis Service.
 
 ## Evolution - addition of quality rules
 
