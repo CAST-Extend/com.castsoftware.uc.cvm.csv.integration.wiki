@@ -112,3 +112,13 @@ Any new rules must be declared in 2 components:
 - in Metric Tree, with a new metric_id, with PROPID used for the above property. SETID is same for all rules.                
 
 The extension code (Python procedural code) has been made generic and does not need to be changed to accept new rules.
+
+## Evolution - addition of non-standard technologies
+
+Due to the requirement for explicit techno filter (if confirmed) in metric tree, no support for non standard technologies has been provided.
+Some technologies may be required however : Coldfusion, Shell for sure, maybe RPG ? maybe others ?
+To achieve this:
+- add the techno filters (after the 37 standard technos) in the generation of metric tree (file IMPLTechnologies.xml).
+- add a dependency to corresponding extension (com.castsoftware.shell, version 1.0.6 for Shell, com.castsoftware.uc.ColdFusion, verson 2.2.2 for ColdFusion).
+That way one ensure the language is defined in the target KB. (failure to have the extension will make the current extension registration fails, due to undefined techno in the metric tree).
+ 
