@@ -111,6 +111,9 @@ Any new rules must be declared in 2 components:
 - in partial Metamodel, as a property
 - in Metric Tree, with a new metric_id, with PROPID used for the above property. SETID is same for all rules.                
 
+For this purpose, some tooling is proposed separately, in the form of a Labs extension, see 
+[link to CSV tooling](https://extend.castsoftware.com/V2/packages/com.castsoftware.labs.3rdparty.csv.integration/2.1.5).
+
 The extension code (Python procedural code) has been made generic and does not need to be changed to accept new rules.
 
 ## Evolution - addition of non-standard technologies
